@@ -1,8 +1,6 @@
 # Shodan Monitor Export
 
-<p align="center">
-<img src="assets/Little-Cedar-Group-logo-3c-dark-transparent.svg" alt="Little Cedar Group" width="120" />
-</p>
+![Little Cedar Group](assets/little-cedar-group.png)
 
 Built for Little Cedar Group to pull Shodan results for hosts covered by external discovery scans. Monitored addresses live in Shodan Monitor. This export uses that account's API key to list those alerts, look up each host, and write every open service to a CSV for review.
 
