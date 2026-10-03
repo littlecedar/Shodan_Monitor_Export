@@ -87,7 +87,7 @@ python3 shodan_import.py --output-dir .
 2. IPs from those alerts (single addresses and networks up to 256 hosts)
 3. Current services for each IP
 
-One CSV row per open service. A host Shodan has no banners for still gets one stub row.
+One CSV row per open service. Even if Shodan has no banners for a host, it still gets one stub row.
 
 ### Output
 
