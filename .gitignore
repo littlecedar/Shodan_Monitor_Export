@@ -1,0 +1,7 @@
+api/shodan.env
+.env
+*.csv
+*.csv.tmp
+.venv/
+__pycache__/
+*.pyc
