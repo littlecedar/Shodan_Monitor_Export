@@ -1,6 +1,8 @@
 # Shodan Monitor Export
 
-Exports only the hosts on this Shodan account's Monitor (network alerts) to a CSV. The API key lists those alerts, each IP is looked up, and each open service becomes one row.
+![Little Cedar Group](assets/little-cedar-group.png)
+
+Built for Little Cedar Group to pull Shodan results for hosts covered by external discovery scans. Monitored addresses live in Shodan Monitor. This export uses that account's API key to list those alerts, look up each host, and write every open service to a CSV for review.
 
 Clone the repo on the host that will run it. Paths below are relative to that directory.
 
@@ -160,4 +162,3 @@ python3 -c "import os, shodan; alerts=shodan.Shodan(os.environ['SHODAN_API_KEY']
 | `shodan_import.py` | Monitor-only CSV exporter |
 | `requirements.txt` | Python dependency (`shodan`) |
 | `api/shodan.env` | API key, created on the host, never committed |
-
